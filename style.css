@@ -1,0 +1,482 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+    color: #29243d;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #ffffff;
+    padding: 20px 8%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #4935a8;
+    font-size: 28px;
+}
+
+.logo span,
+footer h2 span {
+    color: #a18be9;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #29243d;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #7257d5;
+}
+
+.nav-btn {
+    background-color: #4935a8;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 90px 8%;
+    background-color: #f5f2ff;
+    min-height: 470px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tagline {
+    color: #7257d5;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #7257d5;
+}
+
+.description {
+    color: #686477;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn {
+    background-color: #4935a8;
+    color: white;
+    padding: 14px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.secondary-btn {
+    border: 2px solid #4935a8;
+    color: #4935a8;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.primary-btn:hover,
+.nav-btn:hover {
+    background-color: #302078;
+}
+
+.secondary-btn:hover {
+    background-color: #e7e0ff;
+}
+
+
+/* HERO ILLUSTRATION CARD */
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-card {
+    background: white;
+    width: 330px;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(73, 53, 168, 0.15);
+}
+
+.student-icon {
+    font-size: 75px;
+    margin-bottom: 20px;
+}
+
+.image-card h2 {
+    color: #4935a8;
+    margin-bottom: 12px;
+}
+
+.image-card p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.progress {
+    height: 9px;
+    background: #e9e3ff;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.progress-fill {
+    width: 75%;
+    height: 100%;
+    background: #8064db;
+    border-radius: 10px;
+}
+
+.image-card small {
+    color: #777;
+}
+
+
+/* COURSES SECTION */
+
+.courses {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-heading > p {
+    color: #7257d5;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.section-heading span {
+    color: #777;
+    line-height: 1.7;
+}
+
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 45px;
+    flex-wrap: wrap;
+}
+
+.course-card {
+    flex: 1 1 220px;
+    max-width: 320px;
+    padding: 35px 25px;
+    background-color: #ffffff;
+    border: 1px solid #eee9ff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+}
+
+.course-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.course-card h3 {
+    color: #4935a8;
+    margin-bottom: 15px;
+}
+
+.course-card p {
+    color: #777;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.course-card a {
+    color: #7257d5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    background-color: #f5f2ff;
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 650px;
+    margin: auto;
+}
+
+.about h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about-content > p:last-child {
+    color: #777;
+    line-height: 1.8;
+}
+
+.benefits {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.benefit-card {
+    flex: 1 1 200px;
+    max-width: 280px;
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+}
+
+.benefit-card span {
+    font-size: 40px;
+}
+
+.benefit-card h3 {
+    margin: 15px 0;
+    color: #4935a8;
+}
+
+.benefit-card p {
+    color: #777;
+    line-height: 1.6;
+}
+
+
+/* JOIN SECTION */
+
+.join {
+    text-align: center;
+    padding: 75px 20px;
+    background-color: #4935a8;
+    color: white;
+}
+
+.join h2 {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.join p {
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.join-btn {
+    display: inline-block;
+    background-color: white;
+    color: #4935a8;
+    padding: 14px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.join-btn:hover {
+    background-color: #e9e3ff;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #211a3c;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+}
+
+footer > p {
+    color: #c8c1df;
+}
+
+.social-links {
+    margin: 25px 0;
+}
+
+.social-links a {
+    color: #c8baff;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.social-links a:hover {
+    color: white;
+}
+
+.copyright {
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .course-container,
+    .benefits {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card,
+    .benefit-card {
+        width: 100%;
+    }
+
+    .join h2 {
+        font-size: 26px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 20px 4%;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .nav-btn {
+        padding: 10px 18px;
+    }
+
+    .hero h1 {
+        font-size: 31px;
+    }
+
+    .image-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .section-heading h2,
+    .about h2 {
+        font-size: 27px;
+    }
+
+    .social-links a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
